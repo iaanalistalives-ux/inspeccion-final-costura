@@ -27,3 +27,6 @@ Según las entradas por el portal de los últimos 30 días al 21/10/2026: 3 pers
 ## Quién puede registrar
 - Lo decide la base dentro de `ifc_api`: `ifc_puede_escribir_` para registrar; sin permiso, "Este usuario solo puede consultar". `dashboard.html` nunca registra.
 - A Sistemas: `ifc_puede_escribir_` es la pieza que reemplazan con su seguridad.
+
+## Botones por persona (desde el 02/12/2026)
+Bloque `lives-botones` (id `lsBotJs`) en `dashboard.html`; cada pantalla declara sus botones en `window.LS_BOT`. Códigos `IFC-` en `registra_herramientas` (modo `boton`); quién los tiene, en `bot_permisos`; puerta `bot_api`. Se manejan en el Administrador de usuarios. Mientras `libre_hoy` sea verdadero solo anotan el uso, no bloquean. Es candado de pantalla: lo que guarda conserva además su permiso. Si se cambia el texto, id u `onclick` de un botón, revisar su selector.
